@@ -95,18 +95,25 @@ dd { color: var(--muted); }
 
 /* Contacto */
 .contact { background: var(--forest); color: #fff; padding: clamp(56px, 7vw, 104px) max(5vw, 20px); }
-.contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(36px, 6vw, 88px); align-items: center; }
-.contact .lead { margin: 20px 0 30px; color: rgb(255 255 255 / .86); }
-.ways span { color: var(--green-soft); }
-.ways { list-style: none; display: grid; gap: 4px; }
-.ways li { display: grid; grid-template-columns: 6em 1fr; align-items: center; min-height: 40px; }
-.ways a { font-weight: 700; overflow-wrap: anywhere; }
-form { background: #fff; color: var(--ink); border-radius: 22px; padding: clamp(22px, 3vw, 36px); display: grid; }
-label { font-weight: 700; margin-bottom: 6px; }
-input, select, textarea { font: inherit; color: var(--ink); width: 100%; min-height: 50px; padding: 10px 14px; border: 2px solid #8a958e; border-radius: 10px; background: #fff; margin-bottom: 18px; resize: vertical; }
-::placeholder { color: #6b776f; }
-input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--green); outline-offset: 0; border-color: var(--green); }
-form .btn { width: 100%; }
+.contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(36px, 6vw, 88px); align-items: start; }
+.contact .lead { margin: 20px 0 0; color: rgb(255 255 255 / .86); max-width: 30em; }
+.ways-title { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--green-soft); margin: 36px 0 12px; }
+.ways { list-style: none; display: grid; gap: 8px; }
+.ways a { display: flex; align-items: center; gap: 14px; min-height: 60px; padding: 10px 16px; border: 1px solid rgb(255 255 255 / .22); border-radius: 12px; text-decoration: none; font-weight: 700; overflow-wrap: anywhere; transition: background-color .15s, border-color .15s; }
+.ways a:hover { background: rgb(255 255 255 / .08); border-color: rgb(255 255 255 / .45); }
+.ways .icon { flex: none; color: var(--green-soft); }
+.ways-label { display: block; font-size: 13px; font-weight: 600; color: var(--green-soft); line-height: 1.3; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.form { background: #fff; color: var(--ink); border-radius: 18px; border-top: 8px solid var(--red); padding: clamp(22px, 3vw, 36px); box-shadow: 0 30px 60px -30px rgb(0 0 0 / .55); }
+.field { margin-bottom: 18px; }
+.field label { display: block; font-weight: 700; margin-bottom: 6px; }
+.field input, .field select, .field textarea { display: block; font: inherit; color: var(--ink); width: 100%; min-height: 50px; padding: 10px 14px; border: 1.5px solid #8a958e; border-radius: 10px; background: #fff; }
+.field textarea { resize: vertical; min-height: 128px; }
+.field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible { outline: 3px solid var(--green); outline-offset: 1px; border-color: var(--green); }
+.field [aria-invalid=true] { border-color: var(--red); }
+.field-error { color: var(--red); font-weight: 600; font-size: 15px; margin-top: 6px; }
+.field-help { color: var(--muted); font-size: 15px; margin-top: 6px; }
+.form .btn { width: 100%; gap: 10px; }
 .form-hint { margin-top: 12px; font-size: 14px; color: var(--muted); text-align: center; }
 .footer { background: var(--forest-2); color: #fff; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 26px max(5vw, 20px); font-size: 16px; }
 
