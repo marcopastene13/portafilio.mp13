@@ -22,3 +22,10 @@ export const stack = [
   ['Datos', 'PostgreSQL, Neon, Supabase, Sequelize'],
   ['Publicación', 'Vercel, Render, Cloudinary, Resend'],
 ]
+
+// Textos para buscadores y para la vista previa al compartir el enlace.
+export const seo = {
+  title: 'Marco Pastene · Desarrollador full stack en Chile',
+  description: 'Marco Pastene, desarrollador full stack en Chile. Aplicaciones web y móviles a la medida: rutas de reparto, bodega, reservas y sitios corporativos.',
+  share: 'Aplicaciones web y móviles a la medida para empresas y pymes en Chile.',
+}

@@ -10,7 +10,6 @@ export default function App() {
       <Hero />
       <main>
         {projects.map((p, i) => <Project key={p.id} project={p} flip={i % 2 === 1} />)}
-        <p className="note">Las capturas de TuRutaApp y OperacionFruta usan datos ficticios.</p>
         <Work />
         <Contact />
       </main>

@@ -14,6 +14,14 @@ export default function Contact() {
   ].filter(Boolean).join('\n\n')
   const href = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`
 
+  // Abre WhatsApp en otra pestaña; si el navegador la bloquea, usa la misma.
+  function send(e) {
+    e.preventDefault()
+    const tab = window.open(href, '_blank')
+    if (tab) tab.opener = null
+    else window.location.href = href
+  }
+
   return (
     <section className="contact" id="contacto">
       <div className="wrap contact-grid">
@@ -27,7 +35,7 @@ export default function Contact() {
             <li><span>GitHub</span><a href={site.github} target="_blank" rel="noreferrer">marcopastene13</a></li>
           </ul>
         </div>
-        <form onSubmit={(e) => e.preventDefault()}>
+        <form onSubmit={send}>
           <label htmlFor="c-name">Tu nombre</label>
           <input id="c-name" autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} />
           <label htmlFor="c-type">Qué necesitas</label>
@@ -35,8 +43,9 @@ export default function Contact() {
             {TYPES.map((t) => <option key={t}>{t}</option>)}
           </select>
           <label htmlFor="c-detail">Cómo lo resuelves hoy</label>
-          <textarea id="c-detail" rows="4" value={detail} onChange={(e) => setDetail(e.target.value)} />
-          <a className="btn btn-green" href={href} target="_blank" rel="noreferrer">Abrir en WhatsApp</a>
+          <textarea id="c-detail" rows="4" placeholder="Ej.: llevamos los pedidos en una planilla y se nos pierden" value={detail} onChange={(e) => setDetail(e.target.value)} />
+          <button className="btn btn-green" type="submit">Abrir en WhatsApp</button>
+          <p className="form-hint">No se envía nada desde esta página: el mensaje queda listo en tu WhatsApp.</p>
         </form>
       </div>
     </section>

@@ -5,7 +5,7 @@ export const projects = [
     id: 'turutaapp',
     name: 'TuRutaApp',
     kind: 'Producto propio, aplicación web instalable',
-    bg: '#4338ca', ink: '#ffffff', soft: '#d9d7ff',
+    bg: '#efeae0', ink: '#15231c', soft: '#4a5a51', demo: true,
     lead: 'Rutas de reparto de principio a fin: la oficina planifica, el chofer entrega y cada entrega queda con foto.',
     points: [
       'Panel del día con el avance de cada ruta y chofer',
@@ -25,7 +25,7 @@ export const projects = [
     id: 'operacionfruta',
     name: 'OperacionFruta',
     kind: 'Gestión de bodega, para Team Balance',
-    bg: '#1f3d28', ink: '#ffffff', soft: '#cfe0d2',
+    bg: '#215c43', ink: '#ffffff', soft: '#cde3d6', demo: true,
     lead: 'El trabajo de una bodega de fruta, que se llevaba en papel, convertido en una app que se usa de pie y con una mano.',
     points: [
       'Los pedidos fijos del mes se cargan de una vez y se ajustan cada semana',
@@ -44,7 +44,7 @@ export const projects = [
     id: 'teambalance',
     name: 'Web Team Balance',
     kind: 'Sitio corporativo, rediseño en desarrollo',
-    bg: '#f6b51e', ink: '#10211f', soft: '#3a3210',
+    bg: '#e3ede6', ink: '#15231c', soft: '#3f5247',
     lead: 'Rediseño completo del sitio de una empresa que lleva fruta y bienestar a oficinas de Santiago.',
     points: [
       'Cotizador que arma el pedido semanal y llega por correo a la empresa',
@@ -61,7 +61,7 @@ export const projects = [
     id: 'appvisame',
     name: 'Appvisame',
     kind: 'Producto propio, app para iOS y Android en desarrollo',
-    bg: '#ff6b5b', ink: '#2b0a06', soft: '#4a140d',
+    bg: '#a32e1b', ink: '#ffffff', soft: '#f8dcd5',
     lead: 'Una alarma que suena por lugar y no por hora: te despierta antes de tu estación o paradero.',
     points: [
       'Más de 12.000 paraderos y estaciones de Santiago, con búsqueda sin conexión',
@@ -81,7 +81,7 @@ export const projects = [
     id: 'centro-psicologico',
     name: 'Centro Psicológico Centenario',
     kind: 'Sitio con reserva de horas, publicado',
-    bg: '#cfe3d4', ink: '#17352a', soft: '#2f5344',
+    bg: '#f6f3ec', ink: '#15231c', soft: '#4a5a51',
     lead: 'Sitio de un centro de atención psicológica en Maipú donde el paciente elige profesional y reserva su hora.',
     points: [
       'Perfil de cada profesional con sus horas disponibles',
@@ -90,7 +90,7 @@ export const projects = [
     ],
     stack: 'React, Bootstrap, Node.js, Express, PostgreSQL',
     url: 'https://www.centropsicologicocentenario.cl',
-    urlLabel: 'Visitar centropsicologicocentenario.cl',
+    urlLabel: 'Visitar el sitio',
     shots: [
       { src: 'cp', label: 'Portada', alt: 'Portada del Centro Psicológico Centenario' },
       { src: 'cp-m', label: 'En el celular', alt: 'Portada del centro en el celular', phone: true },
