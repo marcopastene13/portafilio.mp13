@@ -1,4 +1,4 @@
-ad# Portafolio de Marco Pastene
+# Portafolio de Marco Pastene
 
 Vite + React + CSS. Sin backend: el formulario abre WhatsApp con el mensaje escrito.
 

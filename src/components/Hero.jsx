@@ -8,7 +8,7 @@ export default function Hero() {
         <div className="nav-links">
           <a href="#proyectos">Proyectos</a>
           <a href="#trabajo">Cómo trabajo</a>
-          <a href="#contacto">Contacto</a>
+          <a className="nav-cta" href="#contacto">Contacto</a>
         </div>
       </nav>
       <div className="hero-body">
