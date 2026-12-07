@@ -1,5 +1,5 @@
 {
-  "name": "portafolio-web",
+  "name": "portafolio-marco-pastene",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource-variable/bricolage-grotesque": "^5.3.1",
+    "@fontsource-variable/schibsted-grotesk": "^5.3.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

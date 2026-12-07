@@ -1,24 +1,20 @@
-import Header from './components/Header.jsx';
-import Hero from './components/Hero.jsx';
-import Projects from './components/Projects.jsx';
-import Process from './components/Process.jsx';
-import About from './components/About.jsx';
-import Contact from './components/Contact.jsx';
-import Footer from './components/Footer.jsx';
+import Hero from './components/Hero.jsx'
+import Project from './components/Project.jsx'
+import Work from './components/Work.jsx'
+import Contact from './components/Contact.jsx'
+import { projects } from './data/projects.js'
 
 export default function App() {
   return (
     <>
-      <a className="saltar" href="#contenido">Saltar al contenido</a>
-      <Header />
-      <main id="contenido" tabIndex={-1}>
-        <Hero />
-        <Projects />
-        <Process />
-        <About />
+      <Hero />
+      <main>
+        {projects.map((p, i) => <Project key={p.id} project={p} flip={i % 2 === 1} />)}
+        <p className="note">Las capturas de TuRutaApp y OperacionFruta usan datos ficticios.</p>
+        <Work />
         <Contact />
       </main>
-      <Footer />
+      <footer className="footer"><span>Marco Pastene Santander</span><span>Desarrollador full stack, Chile</span><a href="#inicio">Volver arriba</a></footer>
     </>
-  );
+  )
 }

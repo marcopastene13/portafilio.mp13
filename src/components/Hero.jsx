@@ -1,40 +1,32 @@
-import { persona, portada } from '../data/site.js';
-import { proyectos } from '../data/projects.js';
-import Icon from './Icon.jsx';
+import { projects } from '../data/projects.js'
 
 export default function Hero() {
   return (
-    <section id="inicio" className="portada" aria-labelledby="portada-titulo">
-      <div className="contenedor portada__grilla">
-        <div className="portada__texto">
-          <p className="etiqueta">{portada.etiqueta}</p>
-          <h1 id="portada-titulo" className="portada__titulo">{portada.titulo}</h1>
-          <p className="portada__bajada">{portada.bajada}</p>
-          <div className="acciones">
-            <a className="boton" href="#contacto">{portada.botonPrincipal} <Icon name="flecha" /></a>
-            <a className="boton boton--borde" href="#proyectos">{portada.botonSecundario} <Icon name="abajo" /></a>
+    <header className="hero" id="inicio">
+      <nav className="nav" aria-label="Principal">
+        <a className="brand" href="#inicio">Marco Pastene</a>
+        <div className="nav-links">
+          <a href="#proyectos">Proyectos</a>
+          <a href="#trabajo">Cómo trabajo</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </nav>
+      <div className="hero-body">
+        <img className="hero-photo" src="./img/marco.jpg" width="613" height="621" alt="Marco Pastene con Santiago y la cordillera de fondo" />
+        <div className="hero-copy">
+          <h1>Desarrollo aplicaciones web y móviles para el trabajo de todos los días.</h1>
+          <p>Soy desarrollador full stack en Chile. Tomo procesos que viven en papel, planillas y mensajes, y los convierto en software que la gente usa.</p>
+          <div className="actions">
+            <a className="btn btn-white" href="#contacto">Cuéntame tu proyecto</a>
+            <a className="btn btn-line" href="#proyectos">Ver proyectos</a>
           </div>
         </div>
-        <figure className="portada__foto">
-          <img src={persona.foto} srcSet="/mifoto-400.webp 400w, /mifoto.webp 613w" sizes="(min-width: 960px) 420px, 80vw"
-            width="613" height="621" alt={persona.fotoAlt} fetchPriority="high" />
-          <span className="portada__baranda" aria-hidden="true" />
-        </figure>
       </div>
-      <nav className="contenedor accesos" aria-labelledby="accesos-titulo">
-        <h2 id="accesos-titulo" className="accesos__titulo">{portada.accesosTitulo}</h2>
-        <ol className="accesos__lista">
-          {proyectos.map((p, i) => (
-            <li key={p.id}>
-              <a className={`acceso color-${p.color}`} href={`#${p.id}`}>
-                <span className="acceso__num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
-                <span className="acceso__nombre">{p.nombre}</span>
-                <span className="acceso__tipo">{p.estado}</span>
-              </a>
-            </li>
-          ))}
-        </ol>
+      <nav className="strip" id="proyectos" aria-label="Proyectos">
+        {projects.map((p) => (
+          <a key={p.id} href={`#${p.id}`} style={{ background: p.bg, color: p.ink }}>{p.name}</a>
+        ))}
       </nav>
-    </section>
-  );
+    </header>
+  )
 }
